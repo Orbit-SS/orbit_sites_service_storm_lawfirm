@@ -31,6 +31,8 @@ app.get("/messages", (_req, res) => {
   res.json(messages);
 });
 
+
+
 app.post("/message", async (req, res) => {
   const { message } = req.body;
 
